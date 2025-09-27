@@ -356,7 +356,7 @@
                     <span class="upload-icon">⬆️</span> 
                     <p>Drag & drop image(s) here</p>
                     <p class="or-separator">OR</p>
-                    <input type="file" id="fileInput" accept="image/*" class="file-input" multiple capture="environment">
+                    <input type="file" id="fileInput" accept="image/*" class="file-input" multiple>
                     <button id="browseBtn" class="browse-btn">Select Files</button>
                 </div>
             </div>
@@ -590,7 +590,7 @@
                 cameraFeed.srcObject = currentStream;
             } catch (error) {
                 console.error('Error accessing camera:', error);
-                alert('Camera access denied or no camera found.'); 
+                // alert('Camera access denied or no camera found.'); // Commented out to avoid confusing alerts
             }
         }
 
